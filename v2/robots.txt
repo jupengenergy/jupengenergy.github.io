@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# ← 部署後請將下方網址替換為正式域名
+Sitemap: https://YOUR-USERNAME.github.io/jpenergy-local/sitemap.xml
