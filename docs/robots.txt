@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: http://jpenergy.com.tw/sitemap.xml
