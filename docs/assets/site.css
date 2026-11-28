@@ -24,6 +24,7 @@ a:focus-visible { outline: 2px solid #538164; outline-offset: 5px; }
 .header-inner, .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 5rem; }
 .brand { display: block; flex: 0 0 auto; }
 .brand img { display: block; width: 9rem; height: auto; }
+.menu-toggle { display: none; }
 nav { display: flex; flex-wrap: wrap; gap: .35rem clamp(.8rem, 3vw, 2rem); }
 nav a { text-decoration: none; font-size: .94rem; }
 nav a:hover { text-decoration: underline; color: var(--green); }
@@ -87,6 +88,30 @@ dt { color: #d0e1d5; }
 @media (max-width: 43rem) {
   .wrap { width: calc(100% - 2rem); }
   .header-inner { align-items: flex-start; flex-direction: column; gap: .65rem; padding-block: .9rem; }
+  .header-inner[data-mobile-menu] { flex-direction: row; flex-wrap: wrap; align-items: center; }
+  .header-inner[data-mobile-menu] .menu-toggle {
+    display: inline-grid;
+    place-content: center;
+    gap: 4px;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 1px solid var(--line);
+    border-radius: .25rem;
+    background: white;
+    color: var(--ink);
+    cursor: pointer;
+  }
+  .menu-toggle:focus-visible { outline: 2px solid #538164; outline-offset: 3px; }
+  .menu-toggle span { width: 18px; height: 2px; border-radius: 1px; background: currentColor; }
+  .header-inner[data-mobile-menu] nav {
+    flex: 0 0 100%;
+    flex-direction: column;
+    gap: 0;
+    border-top: 1px solid var(--line);
+  }
+  .header-inner[data-mobile-menu] .menu-toggle[aria-expanded="false"] + nav { display: none; }
+  .header-inner[data-mobile-menu] nav a { display: block; padding: .65rem 0; }
   .hero { background-position: 59% center; }
   .about, .company-inner, .contact, .service-list, .project-grid { grid-template-columns: 1fr; }
 }

@@ -20,7 +20,7 @@
   <meta property="og:image:alt" content="工廠屋頂設置太陽光電模組的示意圖">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" sizes="64x64" href="./assets/favicon.png">
-  <link rel="stylesheet" href="./assets/site.css?v=7fe25d3fc3f0">
+  <link rel="stylesheet" href="./assets/site.css?v=f56e49a0b4d8">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -76,7 +76,12 @@
   <header class="header">
     <div class="wrap header-inner">
       <a class="brand" href="#top"><img src="./assets/jupeng-logo.png" width="403" height="198" alt="聚鵬能源與星曜翔能源"></a>
-      <nav aria-label="主選單">
+      <button class="menu-toggle" type="button" aria-label="開啟選單" aria-expanded="false" aria-controls="main-menu">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+      <nav id="main-menu" aria-label="主選單">
         <a href="#about">關於公司</a>
         <a href="#services">光電服務</a>
         <a href="#projects">施工案例</a>
@@ -192,5 +197,38 @@
     </section>
   </main>
   <footer class="footer"><div class="wrap footer-inner"><span>聚鵬能源 × 星曜翔能源</span><a href="#top">回到頂端</a></div></footer>
+  <script>
+    const menuButton = document.querySelector('.menu-toggle');
+    const menu = document.getElementById('main-menu');
+    const header = menuButton.parentElement;
+
+    function setMenuExpanded(expanded) {
+      menuButton.setAttribute('aria-expanded', String(expanded));
+      menuButton.setAttribute('aria-label', expanded ? '關閉選單' : '開啟選單');
+    }
+
+    menuButton.addEventListener('click', () => {
+      setMenuExpanded(menuButton.getAttribute('aria-expanded') === 'false');
+    });
+
+    menu.addEventListener('click', (event) => {
+      const link = event.target.closest('a');
+      if (!link || menuButton.getAttribute('aria-expanded') !== 'true' || !menuButton.offsetWidth) return;
+      const section = document.getElementById(link.hash.slice(1));
+      if (section) {
+        section.tabIndex = -1;
+        section.focus({ preventScroll: true });
+      }
+      setMenuExpanded(false);
+    });
+
+    header.addEventListener('keydown', (event) => {
+      if (event.key !== 'Escape' || menuButton.getAttribute('aria-expanded') !== 'true' || !menuButton.offsetWidth) return;
+      setMenuExpanded(false);
+      menuButton.focus();
+    });
+
+    header.dataset.mobileMenu = '';
+  </script>
 </body>
 </html>
