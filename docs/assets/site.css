@@ -46,7 +46,7 @@ h2 { margin-bottom: 0; font-size: clamp(2.1rem, 5vw, 4rem); letter-spacing: -.04
 .button { display: inline-flex; justify-content: center; align-items: center; padding: .8rem 1.3rem; border-radius: .25rem; background: var(--lime); color: var(--ink); text-decoration: none; font-weight: 750; }
 .button:hover { background: #ebf9be; }
 .section { padding-block: clamp(3.8rem, 9vw, 7.8rem); }
-.about, .company-inner { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: clamp(1.5rem, 6vw, 6rem); }
+.about, .company-inner, .contact { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: clamp(1.5rem, 6vw, 6rem); }
 .about-copy { font-size: clamp(1.05rem, 2vw, 1.28rem); color: #324b40; }
 .about-copy p:last-child { margin-bottom: 0; }
 .services { background: #e9f0e8; }
@@ -66,6 +66,12 @@ h2 { margin-bottom: 0; font-size: clamp(2.1rem, 5vw, 4rem); letter-spacing: -.04
 .faq summary { cursor: pointer; font-weight: 750; }
 .faq p { margin-top: .65rem; }
 .company-inner { margin-top: 2rem; }
+.contact address { margin-top: 1.25rem; font-style: normal; }
+.contact address p { margin-bottom: .5rem; }
+.contact address a { overflow-wrap: anywhere; }
+.contact-line { margin: 0; }
+.contact-line img { display: block; width: min(100%, 14rem); height: auto; padding: .65rem; background: white; }
+.contact-line figcaption { margin-top: .65rem; }
 .company, .footer { background: var(--ink); color: white; }
 dl { margin: 0 0 1.5rem; }
 dl div { display: grid; grid-template-columns: 6rem 1fr; gap: .75rem; padding: .75rem 0; border-top: 1px solid #496257; }
@@ -76,7 +82,7 @@ dt { color: #d0e1d5; }
   .wrap { width: calc(100% - 2rem); }
   .header-inner { align-items: flex-start; flex-direction: column; gap: .65rem; padding-block: .9rem; }
   .hero { background-position: 59% center; }
-  .about, .company-inner, .service-list, .project-grid { grid-template-columns: 1fr; }
+  .about, .company-inner, .contact, .service-list, .project-grid { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
