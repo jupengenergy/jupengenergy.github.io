@@ -36,9 +36,7 @@
 
 | 位置 | 說明 |
 |---|---|
-| `index.html` → 聯繫我們區塊 | 服務專線、電子信箱（目前為佔位） |
-| `js/main.js` → `CONTACT_EMAIL` | 正式聯絡信箱（表單預設以 mailto 送出） |
-| `js/main.js` → `FORM_ENDPOINT` | 若要用免後端表單服務（如 [Formspree](https://formspree.io)），填入 endpoint 即自動改用 POST 送出 |
+| `js/main.js` → `FORM_ENDPOINT` | （選用）若要用免後端表單服務（如 [Formspree](https://formspree.io)），填入 endpoint 即自動改用 POST 送出；預設以 mailto 寄至 tim121416@gmail.com |
 | `robots.txt` / `sitemap.xml` / `index.html` og:image | 正式網址 |
 
 ## 目錄結構

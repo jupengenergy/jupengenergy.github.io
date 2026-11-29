@@ -1,3 +1,6 @@
+/* 暫時隱藏用（租金試算區塊）：還原時移除 HTML 中的 tmp-hidden 類別即可 */
+.tmp-hidden{display:none!important}
+
 /* ============ Tokens ============ */
 :root{
   --navy-900:#081426;
@@ -344,6 +347,11 @@ input[type=range]{width:100%;accent-color:var(--sun-500);height:28px;cursor:poin
 .contact-info strong{display:block;font-size:.85rem;color:var(--muted);letter-spacing:.06em;margin-bottom:2px}
 .contact-info a{font-weight:700;color:var(--navy-700)}
 .contact-info a:hover{color:var(--sun-600)}
+.line-item .qr{
+  width:112px;height:112px;flex:none;border-radius:12px;background:#fff;
+  padding:6px;box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.line-item p{font-size:.9rem;color:var(--muted)}
 
 .contact-form{padding:36px;display:flex;flex-direction:column;gap:18px}
 .f-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}

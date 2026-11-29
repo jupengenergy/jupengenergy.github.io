@@ -221,7 +221,7 @@
      預設以 mailto 送出；若已設定 FORM_ENDPOINT（如 Formspree），則改用 POST。
   ----------------------------------------- */
   var FORM_ENDPOINT = ""; // 例："https://formspree.io/f/你的ID"
-  var CONTACT_EMAIL = "service@example.com"; // ← 請替換為正式信箱
+  var CONTACT_EMAIL = "tim121416@gmail.com";
 
   var form = document.getElementById("contactForm");
   var status = document.getElementById("formStatus");
