@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: http://jpenergy.com.tw/sitemap.xml
+Sitemap: https://jpenergy.com.tw/sitemap.xml
